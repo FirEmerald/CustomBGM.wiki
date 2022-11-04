@@ -1,6 +1,8 @@
 the Not condition inverts the value of the supplied condition.  
 The type name is `custombgm:not`
 
+inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
+
 JSON:
 ```json
 {
