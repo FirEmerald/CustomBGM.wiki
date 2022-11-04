@@ -5,3 +5,7 @@
 * * [[Basic Music provider]]
 * [[Background Music Provider Conditions]]
 * * [[Always True Condition]]
+* * [[Never True Condition]]
+* * [[Not Condition]]
+* * [[Boolean Logic Conditions]]
+* * * [[And Condition]]
