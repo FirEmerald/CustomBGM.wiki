@@ -12,3 +12,5 @@
 * * * [[Or Condition]]
 * * * [[Nand Condition]]
 * * * [[Nor Condition]]
+* * [[Biome Condition]]
+* * [[Combat Condition]]
