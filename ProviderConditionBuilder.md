@@ -1,3 +1,5 @@
+Base class for all Music Provider activation conditions.
+
 JSON format:
 ```
 {
