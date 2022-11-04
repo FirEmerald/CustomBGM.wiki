@@ -1,5 +1,7 @@
 ## [[Home]]
 
 ### Background Music Providers
-* [[Properties common to Music Providers]]
-* * [[Properties of BaseMusicProviderBuilder]]
+* [[Background Music Providers]]
+* * [[Basic Music provider]]
+* [[Background Music Provider Conditions]]
+* * [[Always True Condition]]
