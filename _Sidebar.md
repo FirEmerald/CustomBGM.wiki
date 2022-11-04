@@ -9,3 +9,6 @@
 * * [[Not Condition]]
 * * [[Boolean Logic Conditions]]
 * * * [[And Condition]]
+* * * [[Or Condition]]
+* * * [[Nand Condition]]
+* * * [[Nor Condition]]
