@@ -1,4 +1,4 @@
-This is a condition that returns TRUE if the player is in a DimensionType that matches ANY of the supplied DimensionType tags or names. (note: DimensionTypes do not have any tags by default)
+This is a condition that returns TRUE if the player is in a DimensionType that matches ANY of the supplied DimensionType tags or names. (note: DimensionTypes do not have any tags by default)  
 The type name is `custombgm:dimension_type`
 
 inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
