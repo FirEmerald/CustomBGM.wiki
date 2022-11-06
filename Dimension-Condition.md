@@ -1,4 +1,4 @@
-This is a condition that returns TRUE if the player is in a level (dimension) that matches ANY of the supplied dimension names.
+This is a condition that returns TRUE if the player is in a level (dimension) that matches ANY of the supplied dimension names.  
 The type name is `custombgm:dimension`
 
 inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
