@@ -12,7 +12,7 @@ JSON:
     "tags": [
         "a dimension type tag"
     ], //optional only if "dimensionTypes" is present
-    "dimensionTypes": "a dimension typename",
+    "dimensionTypes": "a dimension type name",
     OR
     "dimensionTypes": [
         "a dimension type name",
