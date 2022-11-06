@@ -14,3 +14,5 @@
 * * * [[Nor Condition]]
 * * [[Biome Condition]]
 * * [[Combat Condition]]
+* * [[Dimension Type Condition]]
+* * [[Dimension Condition]]
