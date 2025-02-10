@@ -1,4 +1,5 @@
 As a rule, all implementations of BGMProvider support a loading condition (like recipes do), an activation condition, and a priority.
+Some implementations will also have a volume option.
 
 2.0.0+:
 
@@ -11,6 +12,7 @@ JSON:
     ], //optional
     "condition": "<a provider condition definition>", // required
     "priority": "<the priority, as an int. higher priorities take precedence. Providers of equal priority will have their musics merged, preserving weights. Also applies compared to BGM and Boss Spawner blocks/minecarts>" // optional, default is 0
+    "volume": <either a float value, or a Provider Volume definition. Not supported by some implementations."> //optional, default is 1
 }
 ```
 
@@ -22,6 +24,8 @@ register.accept(
     <builder_instance>
         .setCondition(<a provider condition>) //optional
         .setPriority(<priority>) //optional
+        .setVolume(<volume>) //optional, not supported by some implementations
+        .build()
 );
 ```
 
