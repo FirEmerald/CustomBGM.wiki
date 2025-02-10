@@ -19,3 +19,4 @@
 * * [[Dimension Condition]]
 * [[Background Music Provider Volumes]]
 * * [[Constant Volume]]
+* * [[Biome Volume]]
