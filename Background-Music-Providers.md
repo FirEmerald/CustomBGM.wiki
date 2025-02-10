@@ -1,5 +1,34 @@
 As a rule, all implementations of BGMProvider support a loading condition (like recipes do), an activation condition, and a priority.
 
+2.0.0+:
+
+JSON format:
+```json
+{
+    "type": "<the type's name>", //required
+    "conditions" [
+        // a loading condition. if any of them return false, the music provider will not be loaded. useful if you want to add music to/for other mods.
+    ], //optional
+    "condition": "<a provider condition definition>", // required
+    "priority": "<the priority, as an int. higher priorities take precedence. Providers of equal priority will have their musics merged, preserving weights. Also applies compared to BGM and Boss Spawner blocks/minecarts>" // optional, default is 0
+}
+```
+
+Datagen (inside MusicProviderProvider.generate(Provider, TriConsumer):
+```java
+register.accept(
+    "<provider name>", 
+    <A list of loader conditions>, 
+    <builder_instance>
+        .setCondition(<a provider condition>) //optional
+        .setPriority(<priority>) //optional
+);
+```
+
+
+older versions:
+
+
 JSON format:
 ```json
 {
