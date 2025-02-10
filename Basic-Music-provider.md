@@ -3,7 +3,6 @@ one will randomly be picked to play when activated.
 
 inherits all properties from [Background Music Providers](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Providers)  
 The type name is `custombgm:base`  
-This implementation supports volume.  
 
 # 2.0.0+:
 ## JSON:
