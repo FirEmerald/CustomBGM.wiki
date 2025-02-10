@@ -2,11 +2,11 @@ As a rule, all implementations of BGMProvider support a loading condition (like 
 
 2.0.0+:
 
-JSON format:
+JSON:
 ```json
 {
     "type": "<the type's name>", //required
-    "conditions" [
+    "conditions": [
         // a loading condition. if any of them return false, the music provider will not be loaded. useful if you want to add music to/for other mods.
     ], //optional
     "condition": "<a provider condition definition>", // required
