@@ -3,7 +3,7 @@ The type name is `custombgm:crouching`
 
 inherits all properties from [[Background Music Provider Conditions]]
 
-JSON:
+### JSON:
 ```json
 {
     "type": "custombgm:crouching",
@@ -11,7 +11,7 @@ JSON:
 }
 ```
 
-DataGen:
+### DataGen:
 ```java
 CrouchingCondition.TRUE //returns TRUE if the player is crouching
 CrouchingCondition.FALSE //returns TRUE if the player is not crouching
