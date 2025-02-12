@@ -1,6 +1,6 @@
 # 2.0.0+ ONLY
 There exists a number of music providers that get their music distributions from in-game sources, such as biomes or screens. These all share a common format.  
-inherits all properties from [Background Music Providers](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Providers) except volume.  
+inherits all properties from [[Background Music Providers]] except volume.  
 The types are:  
 - `custombgm:biome`, which gets the music and volume from the player's current Biome. Is not considered when not in-game.  
 - `custombgm:screen`, which gets the music from the current screen. The volume is always 1.  
