@@ -15,6 +15,8 @@
 * * [[Or Condition]]
 * * [[Nand Condition]]
 * * [[Nor Condition]]
+* * [[Xor Condition]]
+* * [[Xnor Condition]]
 * [[Biome Condition]]
 * [[Combat Condition]]
 * [[Dimension Type Condition]]
