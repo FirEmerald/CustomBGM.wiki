@@ -3,7 +3,7 @@ The type name is `custombgm:health`
 
 inherits all properties from [[Background Music Provider Conditions]]
 
-JSON:
+### JSON:
 ```json
 {
     "type": "custombgm:health",
@@ -12,7 +12,7 @@ JSON:
 }
 ```
 
-DataGen:
+### DataGen:
 ```java
 new HealthCondition(
     <health>, //required, represents the amount of health remaining
