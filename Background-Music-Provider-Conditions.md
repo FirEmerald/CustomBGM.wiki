@@ -3,6 +3,6 @@ Provider Conditions allow Providers to control when their music should and shoul
 ### JSON:
 ```json
 {
-    "type": "<the type's name>", //required
+    "type": "<the type's name>" //required
 }
 ```
