@@ -1,9 +1,8 @@
-As a rule, all implementations of BGMProvider support a loading condition (like recipes do), an activation condition, and a priority.
-Some implementations will also have a volume option.
+As a rule, all implementations of BGMProvider support a loading condition (like recipes do), an activation condition, and a priority.  
+Some implementations will also have a volume option.  
 
-2.0.0+:
-
-JSON:
+# 2.0.0+:
+### JSON:
 ```json
 {
     "type": "<the type's name>", //required
@@ -15,8 +14,7 @@ JSON:
     "volume": <either a float value, or a Provider Volume definition. Not supported by some implementations."> //optional, default is 1
 }
 ```
-
-Datagen (inside MusicProviderProvider.generate(Provider, TriConsumer):
+### Datagen (inside MusicProviderProvider.generate(Provider, TriConsumer):
 ```java
 register.accept(
     "<provider name>", 
@@ -28,12 +26,8 @@ register.accept(
         .build()
 );
 ```
-
-
-older versions:
-
-
-JSON format:
+# Pre-2.0.0:
+### JSON format:
 ```json
 {
     "type": "the type's name", // optional, default is custombgm:base
@@ -44,8 +38,7 @@ JSON format:
     "priority": "the priority, as an int. higher priorities take precedence. Also applies compared to BGM and Boss Spawner blocks/minecarts" // optional, default is 0
 }
 ```
-
-DataGen:
+### DataGen:
 ```java
 new MusicProviderBuilder()
     .addLoadingCondition("JsonObject that represents a loading condition. AFAIK there's no datagen support for those so you'll need to construct one raw") // optional
