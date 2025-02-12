@@ -58,3 +58,14 @@ new BGMDistributionBuilder(
     ) //optional
     .build()
 ```
+## Bounds  
+A simple pair of minimum and maximum that can be used to test if a value is with a range. Comes in both integers and doubles, depending on the context.
+### JSON:
+```json
+{
+    "min": <minimum> //optional, inclusive. Defaults to the minimum possible value.
+    "max": <maximum> //optional, inclusive. Defaults to the maximum possible value.
+}
+```
+### Java:
+there exists a number of constructors with generally self-explanatory names, so I will not be listing them here.
