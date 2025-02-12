@@ -1,0 +1,1 @@
+These conditions pertain to items in the player's inventory.
