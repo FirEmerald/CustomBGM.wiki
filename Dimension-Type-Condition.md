@@ -1,9 +1,32 @@
-This is a condition that returns TRUE if the player is in a DimensionType that matches ANY of the supplied DimensionType tags or names. (note: DimensionTypes do not have any tags by default)  
+This is a condition that returns TRUE if the player is in a DimensionType that matches the supplied DimensionTypes. For 2.0.0+, see [[Common-Values#holderset]]  
 The type name is `custombgm:dimension_type`
 
 inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
-
-JSON:
+# 2.0.0+
+### JSON:
+```json
+{
+    "type": "custombgm:dimension_type",
+    "dimension_type": <the dimension type, as a holder set>
+}
+```
+### DataGen
+```java
+new DimensionTypeCondition.Builder(Provider)
+    .setHolder(<holder>)
+    .setHolders(<list or array of holders>)
+    .setTag(<tag>)
+    .setTags(<list or array of tags>)
+    .setKey(<resource key>)
+    .setKey(<list or array of resource keys>)
+    .setKey(<resource key>)
+    .setKey(<list or array of resource keys>)
+    .setHolderSet(<list or array of holder set>)
+    .setHolderSet(<holder set>)
+    .build()
+```
+# Pre-2.0.0
+### JSON:
 ```json
 {
     "type": "custombgm:dimension_type",
@@ -19,8 +42,7 @@ JSON:
     ] //optional only if "tags" is present
 }
 ```
-
-DataGen:
+### DataGen:
 ```java
 new DimensionTypeConditionBuilder()
     .addTag("a tag or a tag's name")
