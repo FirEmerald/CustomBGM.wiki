@@ -69,3 +69,5 @@ A simple pair of minimum and maximum that can be used to test if a value is with
 ```
 ### Java:
 there exists a number of constructors with generally self-explanatory names, so I will not be listing them here.
+## HolderSet
+A value or set of values from a registry. I will not go into detail about them here, but [here](https://forge.gemwire.uk/wiki/Holders)'s a good resource to start with
