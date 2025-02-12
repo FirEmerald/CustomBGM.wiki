@@ -1,17 +1,26 @@
 This is a condition that always returns FALSE.  
-The type name is `custombgm:never`  
-A type name of `custombgm:false` can also be used
+The type name is `custombgm:never` or `custombgm:false`  
 
-inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
-
-JSON:
+inherits all properties from [[Background Music Provider Conditions]]
+# 2.0.0+
+### JSON:
 ```json
 {
     "type": "custombgm:never"
 }
 ```
-
-DataGen:
+### DataGen:
 ```java
-new NeverConditionBuilder()
+FalseCondition.INSTANCE
+```
+# Pre-2.0.0
+### JSON:
+```json
+{
+    "type": "custombgm:never"
+}
+```
+### DataGen:
+```java
+new AlwaysConditionBuilder()
 ```
