@@ -1,13 +1,8 @@
-All provider conditions are instances of Predicate<Player>
+Provider Conditions allow Providers to control when their music should and should not play. All Provider Conditions are instances of BGMProviderCondition, which is an extension of Predicate<PlayerConditionData>.  
 
-JSON:
+### JSON:
 ```json
 {
-    "type": "the type's name" // required
+    "type": "<the type's name>", //required
 }
-```
-
-DataGen:
-```java
-new Predicate<Player>()
 ```
