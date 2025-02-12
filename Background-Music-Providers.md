@@ -14,7 +14,7 @@ Some implementations will also have a volume option.
     "volume": <either a float value, or a Provider Volume definition. Not supported by some implementations."> //optional, default is 1
 }
 ```
-### Datagen (inside MusicProviderProvider.generate(Provider, TriConsumer):
+### Datagen (inside MusicProviderProvider.generate(Provider, TriConsumer)):
 ```java
 register.accept(
     "<provider name>", 
@@ -27,7 +27,7 @@ register.accept(
 );
 ```
 # Pre-2.0.0:
-### JSON format:
+### JSON:
 ```json
 {
     "type": "the type's name", // optional, default is custombgm:base
