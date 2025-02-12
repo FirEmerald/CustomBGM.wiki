@@ -13,5 +13,7 @@ inherits all properties from [[Background Music Provider Conditions]]
 
 ### DataGen:
 ```java
+<condition to be inverted> (Recommended as some conditions will return a more optimized inverted value)
+OR
 new NotCondition(<condition to be inverted>)
 ```
