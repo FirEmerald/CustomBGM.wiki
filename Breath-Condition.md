@@ -8,7 +8,7 @@ JSON:
 {
     "type": "custombgm:breath",
     "oxygen": <Bounds of Double> //required, represents the amount of oxygen remaining
-    "scaled": <scale> //optional, if true the player's oxygen value will be treated as a fraction of the maximum value, which is normally 300
+    "scaled": <scale> //optional, if true the player's oxygen value will be treated as a fraction of the maximum value, which is normally 300. Defaults to true.
 }
 ```
 
@@ -16,6 +16,6 @@ DataGen:
 ```java
 new BreathCondition(
     <breath>, //required, represents the amount of oxygen remaining
-    scaled //optional, if true the player's oxygen value will be treated as a fraction of the maximum value, which is normally 300
+    scaled //optional, if true the player's oxygen value will be treated as a fraction of the maximum value, which is normally 300. Defaults to true.
     )
 ```
