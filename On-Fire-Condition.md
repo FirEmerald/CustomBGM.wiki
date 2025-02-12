@@ -13,7 +13,7 @@ inherits all properties from [[Background Music Provider Conditions]]
 
 ### DataGen:
 ```java
-OnFireCondition.TRUE //returns TRUE if the player is flying
-OnFireCondition.FALSE //returns TRUE if the player is not flying
+OnFireCondition.TRUE //returns TRUE if the player is on fire
+OnFireCondition.FALSE //returns TRUE if the player is not on fire
 OnFireCondition.of(<is on fire>)
 ```
