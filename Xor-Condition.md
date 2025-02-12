@@ -1,3 +1,4 @@
+# 2.0.0+
 This is a condition that returns TRUE if ONE, and only ONE, of the two conditions it has return TRUE.  
 The type name is `custombgm:xor`  
 
