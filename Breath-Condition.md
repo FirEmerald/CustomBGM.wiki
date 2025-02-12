@@ -3,7 +3,7 @@ The type name is `custombgm:breath`
 
 inherits all properties from [[Background Music Provider Conditions]]
 
-JSON:
+### JSON:
 ```json
 {
     "type": "custombgm:breath",
@@ -11,8 +11,7 @@ JSON:
     "scaled": <scale> //optional, if true the player's oxygen value will be treated as a fraction of the maximum value, which is normally 300. Defaults to true.
 }
 ```
-
-DataGen:
+### DataGen:
 ```java
 new BreathCondition(
     <breath>, //required, represents the amount of oxygen remaining
