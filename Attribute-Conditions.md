@@ -1,0 +1,1 @@
+These conditions pertain to certain attributes of the player, such as their movement state or health.
