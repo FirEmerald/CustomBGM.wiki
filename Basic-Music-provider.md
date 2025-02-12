@@ -1,4 +1,4 @@
-a single sound, list of sounds, or mapping of sounds to weights. (see [Common-Values#music-distribution](https://github.com/FirEmerald/CustomBGM/wiki/Common-Values#music-distribution))   
+a single sound, list of sounds, or mapping of sounds to weights. (see [[Common-Values#music-distribution]])   
 one will randomly be picked to play when activated.
 
 inherits all properties from [[Background Music Providers]]
