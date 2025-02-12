@@ -1,17 +1,26 @@
 This is a condition that always returns TRUE.  
-The type name is `custombgm:always`  
-A type name of `custombgm:true` can also be used
+The type name is `custombgm:always` or `custombgm:true`  
 
-inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
-
-JSON:
+inherits all properties from [[Background Music Provider Conditions]]
+# 2.0.0+
+### JSON:
 ```json
 {
     "type": "custombgm:always"
 }
 ```
-
-DataGen:
+### DataGen:
+```java
+TrueCondition.INSTANCE
+```
+# Pre-2.0.0
+### JSON:
+```json
+{
+    "type": "custombgm:always"
+}
+```
+### DataGen:
 ```java
 new AlwaysConditionBuilder()
 ```
