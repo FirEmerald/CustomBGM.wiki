@@ -6,14 +6,14 @@ The types are:
 - `custombgm:screen`, which gets the music from the current screen. The volume is always 1.  
 - `custombgm:vanilla`, which uses the music and volume from what the vanilla BGM engine would normally set it as.  
 
-# JSON
+### JSON
 ```json
 {
     "loop": <Loop Type> //optional, defaults to FALSE
     "weight": <weight> //optional, defaults to 1
 }
 ```
-# Datagen:
+### Datagen:
 ```java
 new Builder()
     .setLoop(<Loop Type>) //optional
