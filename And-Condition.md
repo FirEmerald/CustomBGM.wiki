@@ -1,16 +1,17 @@
 This is a condition that returns TRUE if, and only if, ALL of the conditions it has return TRUE.  
 The type name is `custombgm:and`  
 
-inherits all properties from [Boolean Logic Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Boolean-Logic-Conditions)
+inherits all properties from [[Boolean Logic Conditions]]
 
-JSON:
+### JSON:
 ```json
 {
     "type": "custombgm:and"
 }
 ```
 
-DataGen:
+### DataGen:
 ```java
-new AndConditionBuilder()
+new AndCondition.Builder()
+	.build()
 ```

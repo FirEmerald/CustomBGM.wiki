@@ -1,16 +1,17 @@
 This is a condition that returns TRUE if, and only if, ALL of the conditions it has return FALSE.  
 The type name is `custombgm:nor`  
 
-inherits all properties from [Boolean Logic Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Boolean-Logic-Conditions)
+inherits all properties from [[Boolean Logic Conditions]]
 
-JSON:
+### JSON:
 ```json
 {
     "type": "custombgm:nor"
 }
 ```
 
-DataGen:
+### DataGen:
 ```java
-new NorConditionBuilder()
+new NorCondition.Builder()
+	.build()
 ```
