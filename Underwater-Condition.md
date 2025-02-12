@@ -7,7 +7,7 @@ inherits all properties from [[Background Music Provider Conditions]]
 ```json
 {
     "type": "custombgm:underwater",
-    "underwater": <is sprinting> //optional, if false will return TRUE if the player is NOT underwater.
+    "underwater": <is underwater> //optional, if false will return TRUE if the player is NOT underwater.
 }
 ```
 
