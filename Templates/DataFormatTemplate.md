@@ -1,10 +1,10 @@
 <info>
 # <versions>
-## JSON:
+### JSON:
 ```json
 <json>
 ```
-## Datagen/Java:
+### Datagen/Java:
 ```java
 <code>
 ```
