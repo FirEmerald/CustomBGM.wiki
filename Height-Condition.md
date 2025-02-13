@@ -7,12 +7,12 @@ inherits all properties from [[Background Music Provider Conditions]]
 ```json
 {
     "type": "custombgm:height",
-    "height": <Bounds of Double> //required, represents the valid height values
+    "height": <Bounds of Double> //required, represents the valid Y values
 }
 ```
 ### DataGen:
 ```java
 new HeightCondition(
-    <height>, //required, represents the valid height values
+    <height>, //required, represents the valid Y values
     )
 ```
