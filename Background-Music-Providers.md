@@ -1,3 +1,5 @@
+Background Music Providers are JSON files, found inside `data/<namespace>/custom_bgm` (for datapack AKA server-side providers) and `assets/<namespace>/custom_bgm` (for resourcepack AKA client-side providers), that tell the BGM engine what music to play and when.  
+
 As a rule, all implementations of BGMProvider support a loading condition (like recipes do), an activation condition, and a priority.  
 Some implementations will also have a volume option.  
 
