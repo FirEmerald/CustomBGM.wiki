@@ -31,14 +31,14 @@
 * * * [[Equipment Condition]]
 * * * [[Slots Condition]]
 * * [[Location Conditions]]
-* * * [[Biome Condition]] (has old)
-* * * [[Dimension Condition]] (has old)
-* * * [[Dimension Type Condition]] (has old)
+* * * [[Biome Condition]]
+* * * [[Dimension Condition]]
+* * * [[Dimension Type Condition]]
 * * * [[In Fluid Condition]]
 * * * [[Sees Sky Condition]]
 * * * [[Structure Condition]]
 * * * [[Underwater Condition]]
-* * [[Combat Condition]] (has old)
+* * [[Combat Condition]]
 * * [[Entity Condition]]
 * * [[In-Game Condition]]
 * * [[Mob Effect Condition]]
