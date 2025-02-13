@@ -35,6 +35,7 @@
 * * [[Level Conditions]]
 * * * [[Difficulty Condition]]
 * * * [[Effective Difficulty Condition]]
+* * * [[Light Level Condition]]
 * * * [[Time Condition]]
 * * * [[Weather Condition]]
 * * [[Location Conditions]]
