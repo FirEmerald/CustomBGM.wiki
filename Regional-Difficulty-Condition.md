@@ -1,4 +1,4 @@
-This is a condition that returns TRUE if the regional difficulty is within a certain range. See [Regional Difficulty](https://minecraft.wiki/w/Difficulty#Regional_difficulty).  
+This is a condition that returns TRUE if the regional difficulty is within a certain range.  See [[Common-Values#bounds]] and [Regional Difficulty](https://minecraft.wiki/w/Difficulty#Regional_difficulty).  
 The type name is `custombgm:regional_difficulty`
 
 inherits all properties from [[Background Music Provider Conditions]]
