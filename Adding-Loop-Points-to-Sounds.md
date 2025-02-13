@@ -12,3 +12,5 @@ For example:
     }
 }
 ```
+
+If you are unaware of how to add or modify sounds using a resourcepack, please check [here](https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack#Adding_new_sounds_or_music)
