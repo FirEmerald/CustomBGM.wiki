@@ -1,4 +1,4 @@
-This is a condition that checks against the current rain level, thunder level, and/or the precipitation the player's position would recieve.  
+This is a condition that checks against the current rain level, thunder level, and/or the precipitation the player's position would recieve. See [[Common-Values#bounds]].  
 The type name is `custombgm:weather`
 
 inherits all properties from [[Background Music Provider Conditions]]
