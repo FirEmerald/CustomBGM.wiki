@@ -42,6 +42,7 @@
 * * * [[Underwater Condition]]
 * * [[Combat Condition]]
 * * [[Difficulty Condition]]
+* * [[Effective Difficulty Condition]]
 * * [[Entity Condition]]
 * * [[In-Game Condition]]
 * * [[Mob Effect Condition]]
