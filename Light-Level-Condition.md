@@ -1,4 +1,4 @@
-This is a condition that returns TRUE if the light levels at the player's position match the given bounds.  
+This is a condition that returns TRUE if the light levels at the player's position match the given bounds. See [[Common-Values#bounds]].  
 The type name is `custombgm:light_level`
 
 inherits all properties from [[Background Music Provider Conditions]]
