@@ -1,10 +1,36 @@
-This is a condition that returns TRUE if the player is combat with a number of entities that matche ANY of the supplied biome tags or names within the specified range.  
+This is a condition that returns TRUE if the player is combat with a number of entities that matche ANY of the supplied biome tags or names within the specified range. If 2.0.0+, see [[Common-Values#bounds]]  
 A player is considered in combat with an entity if the entity is currently targeting the player.
 The type name is `custombgm:combat`
 
 inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
 
-JSON:
+# 2.0.0+
+### JSON:
+```json
+{
+    "type": "custombgm:combat",
+    "entity": <the entity types, as a holder set>, //Optional, not checked if not present
+    "count": <Int bounds> //Optional, defaults to at least 1
+}
+```
+### DataGen
+```java
+new CombatCondition.Builder(Provider)
+    .setEntityCount(<int bounds>)
+    .setHolder(<holder>)
+    .setHolders(<list or array of holders>)
+    .setTag(<tag>)
+    .setTags(<list or array of tags>)
+    .setKey(<resource key>)
+    .setKey(<list or array of resource keys>)
+    .setKey(<resource key>)
+    .setKey(<list or array of resource keys>)
+    .setHolderSet(<list or array of holder set>)
+    .setHolderSet(<holder set>)
+    .build()
+```
+# Pre-2.0.0
+### JSON:
 ```json
 {
     "type": "custombgm:combat",
@@ -22,8 +48,7 @@ JSON:
     "maxEntities": "the maximum number of entities that can be in combat, as an int." // optional, default is Integer.MAX_VALUE
 }
 ```
-
-DataGen:
+### DataGen:
 ```java
 new CombatConditionBuilder()
     .addTag("a tag or a tag's name")
