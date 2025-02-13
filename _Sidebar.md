@@ -47,6 +47,7 @@
 * * [[In-Game Condition]]
 * * [[Mob Effect Condition]]
 * * [[Team Condition]]
+* * [[Time Condition]]
 * [[Play Boss Music Condition]]
 * [[Vanilla Music Condition]]
 ### [[Background Music Provider Volumes]]
