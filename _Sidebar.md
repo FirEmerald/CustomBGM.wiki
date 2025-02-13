@@ -40,6 +40,7 @@
 * * * [[Biome Condition]]
 * * * [[Dimension Condition]]
 * * * [[Dimension Type Condition]]
+* * * [[Height Condition]]
 * * * [[In Fluid Condition]]
 * * * [[In Shape Condition]]
 * * * [[Sees Sky Condition]]
