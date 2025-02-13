@@ -1,6 +1,6 @@
 ## [[Home]]
 * [[Adding Loop Points to Sounds]]
-* [[Common-Values]]
+* [[Common Values]]
 ### [[Background Music Providers]]
 * [[Basic Music provider]]
 * [[Built‐In Music Providers]]
