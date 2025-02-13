@@ -14,7 +14,7 @@ inherits all properties from [[Background Music Provider Conditions]]
 ### DataGen:
 ```java
 new RegionalDifficultyCondition(
-    difficulty, //required, represents the amount of oxygen remaining
+    difficulty, //required
     clamped //optional, default false, if true uses the Clamped regional difficulty (AKA special modifier) instead of the normal regional difficulty
     )
 ```
