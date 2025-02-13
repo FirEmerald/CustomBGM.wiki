@@ -26,6 +26,7 @@
 * * * [[GameMode Condition]]
 * * * [[Health Condition]]
 * * * [[On Fire Condition]]
+* * * [[Scale Condition]]
 * * * [[Sprinting Condition]]
 * * * [[Swimming Condition]]
 * * [[Inventory Conditions]]
