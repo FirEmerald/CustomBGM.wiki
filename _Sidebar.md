@@ -55,6 +55,7 @@
 * * [[Entity Condition]]
 * * [[In-Game Condition]]
 * * [[Mob Effect Condition]]
+* * [[Raid Condition]]
 * * [[Team Condition]]
 * [[Play Boss Music Condition]]
 * [[Vanilla Music Condition]]
