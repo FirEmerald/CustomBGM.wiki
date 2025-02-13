@@ -1,30 +1,20 @@
-This is a condition that returns TRUE if the player is in a biome that matches ANY of the supplied biome tags or names.
-The type name is `custombgm:biome`
+This is a condition that returns TRUE if the player's Game Mode matches the one specified in this condition.  
+The type name is `custombgm:game_mode`
 
 inherits all properties from [[Background Music Provider Conditions]]
 
 ### JSON:
 ```json
 {
-    "type": "custombgm:biome",
-    "tags": "a biome tag",
-    OR
-    "tags": [
-        "a biome tag"
-    ], //optional only if "biomes" is present
-    "biomes": "a biome name",
-    OR
-    "biomes": [
-        "a biome name",
-    ] //optional only if "tags" is present
+    "type": "custombgm:game_mode",
+    "mode": <the game mode>, //normally, values are survival, creative, adventure, or spectator
+    "is_mode": <is this mode> //optional, default true. If false, returns TRUE if the game mode does NOT match.
 }
 ```
-
 ### DataGen:
 ```java
-new BiomeConditionBuilder()
-    .addTag("a tag or a tag's name")
-    .addTags("a list/array of tags or a tags' names")
-    .addBiome("a biome, biome holder, or biome's name")
-    .addBiomes("a list/array of biomes, biome holders, or biomes' names")
+GameModeCondition.of(
+    <game mode> //required
+    <is type> //optional, default true. If false, returns TRUE if the game mode does NOT match.
+)
 ```
