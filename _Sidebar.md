@@ -36,6 +36,7 @@
 * * * [[Dimension Condition]]
 * * * [[Dimension Type Condition]]
 * * * [[In Fluid Condition]]
+* * * [[In Shape Condition]]
 * * * [[Sees Sky Condition]]
 * * * [[Structure Condition]]
 * * * [[Underwater Condition]]
