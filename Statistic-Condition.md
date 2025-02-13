@@ -17,7 +17,7 @@ inherits all properties from [[Background Music Provider Conditions]]
 ### DataGen:
 ```java
 new StatisticCondition.Builder()
-    .addStat(<stat>, <range>)
-    .addStats(Map<stat, range>)
+    .addStat(<stat>, <bounds>)
+    .addStats(Map<stat, bounds>)
     .build()
 ```
