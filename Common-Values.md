@@ -59,7 +59,7 @@ new BGMDistributionBuilder(
     .build()
 ```
 ## Bounds  
-A simple pair of minimum and maximum that can be used to test if a value is with a range. Comes in both integers and doubles, depending on the context.
+A simple pair of minimum and maximum that can be used to test if a value is with a range. Comes in ints, longs, floats, or doubles, depending on the context.
 ### JSON:
 ```json
 {
