@@ -28,6 +28,7 @@
 * * * [[On Fire Condition]]
 * * * [[Scale Condition]]
 * * * [[Sprinting Condition]]
+* * * [[Statistic Condition]]
 * * * [[Swimming Condition]]
 * * [[Inventory Conditions]]
 * * * [[Equipment Condition]]
