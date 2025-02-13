@@ -7,14 +7,14 @@ inherits all properties from [[Background Music Provider Conditions]]
 ```json
 {
     "type": "custombgm:regional_difficulty",
-    "difficulty": <Bounds of Float> //required, represents the amount of oxygen remaining
-    "clamped": <clamped> //optional, if true uses the Clamped regional difficulty (AKA special modifier) instead of the normal regional difficulty
+    "difficulty": <Bounds of Float>
+    "clamped": <clamped> //optional, default false, if true uses the Clamped regional difficulty (AKA special modifier) instead of the normal regional difficulty
 }
 ```
 ### DataGen:
 ```java
-new BreathCondition(
-    <breath>, //required, represents the amount of oxygen remaining
-    scaled //optional, if true the player's oxygen value will be treated as a fraction of the maximum value, which is normally 300. Defaults to true.
+new RegionalDifficultyCondition(
+    difficulty, //required, represents the amount of oxygen remaining
+    clamped //optional, default false, if true uses the Clamped regional difficulty (AKA special modifier) instead of the normal regional difficulty
     )
 ```
