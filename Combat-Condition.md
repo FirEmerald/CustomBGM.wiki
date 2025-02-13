@@ -1,5 +1,5 @@
 This is a condition that returns TRUE if the player is combat with a number of entities that matche ANY of the supplied biome tags or names within the specified range. If 2.0.0+, see [[Common-Values#bounds]]  
-A player is considered in combat with an entity if the entity is currently targeting the player, OR if the attacking entity is another player AND they have attacked this player within a certain number of ticks (configurable in the server config).  
+A player is considered in combat with an entity if the entity is currently targeting the player, OR if the attacking entity is another player AND they have attacked, or been attack by, this player within a certain number of ticks (configurable in the server config).  
 The entity type name for players is `minecraft:player`  
 
 The type name is `custombgm:combat`
