@@ -1,0 +1,1 @@
+These conditions all check certain properties of the level the player is in, and will always return false when not in-game.
