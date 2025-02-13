@@ -1,4 +1,4 @@
-This is a condition that returns TRUE if the player's Y value is within a certain range.  
+This is a condition that returns TRUE if the player's Y value is within a certain range. See [[Common-Values#bounds]].  
 The type name is `custombgm:height`
 
 inherits all properties from [[Background Music Provider Conditions]]
