@@ -1,4 +1,5 @@
 ## [[Home]]
+* [[Adding Loop Points to Sounds]]
 * [[Common-Values]]
 ### [[Background Music Providers]]
 * [[Basic Music provider]]
