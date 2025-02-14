@@ -1,6 +1,7 @@
 This is a condition based on the music that would have normally played in vanilla behavior. See [[Common-Values#holderset]]  
 The type name is `custombgm:vanilla_bgm`
 
+This condition is only valid in resource packs.  
 inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
 
 ### JSON:
