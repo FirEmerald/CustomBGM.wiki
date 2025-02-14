@@ -1,7 +1,7 @@
 Background Music Providers are JSON files, found inside `data/<namespace>/custom_bgm` (for datapack AKA server-side providers) and `assets/<namespace>/custom_bgm` (for resourcepack AKA client-side providers), that tell the BGM engine what music to play and when.  
 
-As a rule, all implementations of BGMProvider support a loading condition (like recipes do), an activation condition, and a priority.  
-Some implementations will also have a volume option.  
+As a rule, all implementations of BGMProvider support a [loading condition](https://docs.neoforged.net/docs/resources/server/conditions/), an [activation condition](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions), and a priority.  
+Some implementations will also have a [volume](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Volumes) option.  
 
 # 2.0.0+:
 ### JSON:
