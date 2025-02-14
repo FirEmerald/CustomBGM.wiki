@@ -1,6 +1,7 @@
 This is a condition that checks for a raid at the player's position. See [[Common-Values#bounds]] and [Raid](https://minecraft.wiki/w/Raid).  
 The type name is `custombgm:raid`
 
+This condition is only valid in data packs.  
 inherits all properties from [[Background Music Provider Conditions]]
 
 ### JSON:
