@@ -1,6 +1,7 @@
 This is a condition that returns TRUE if the player is inside a structure(s). See [[Common-Values#holderset]]  
 The type name is `custombgm:structure`
 
+This condition is only valid in data packs.  
 inherits all properties from [Background Music Provider Conditions](https://github.com/FirEmerald/CustomBGM/wiki/Background-Music-Provider-Conditions)
 
 ### JSON:
