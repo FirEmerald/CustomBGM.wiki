@@ -1,4 +1,4 @@
-This is a condition that returns TRUE if the player's remaining oxygen is within a certain range. See [[Common-Values#bounds]].  
+This is a condition that checks for a raid at the player's position. See [[Common-Values#bounds]] and [Raid](https://minecraft.wiki/w/Raid).  
 The type name is `custombgm:raid`
 
 inherits all properties from [[Background Music Provider Conditions]]
