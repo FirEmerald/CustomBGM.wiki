@@ -1,6 +1,7 @@
 This is a condition that returns TRUE if the player is within a range from their spawn point. The distance of a spawn point in another dimension is considered to be infinity. See [[Common-Values#bounds]].  
 The type name is `custombgm:spawnpoint`
 
+This condition may have alternate behavior on client and server (needs testing).  
 inherits all properties from [[Background Music Provider Conditions]]
 
 ### JSON:
